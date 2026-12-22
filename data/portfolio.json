@@ -2,37 +2,37 @@
     {
         "image": "booki.webp",
         "title": "Booki",
-        "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+        "text": "J’ai intégré une page de réservation d’hébergements à partir de maquettes et adapté son affichage aux différents écrans..",
         "link": "https://github.com/sylvain74pro-tech/p03-booki#"
     },
     {
         "image": "kasa.webp",
         "title": "Kasa",
-        "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-        "link": "https://github.com/sylvain74pro-tech/p05-kasa#"
+        "text": "J’ai développé un site de location d’appartements à partir de maquettes et adapté son affichage aux différents écrans.",
+        "link": "https://github.com/sylvain74pro-tech/projet-8-kasa#"
     },
     {
         "image": "sophie-bluel.webp",
         "title": "sophie bluel",
-        "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+        "text": "J’ai conçu un site de portfolio pour une architecte d’intérieur, en utilisant HTML, CSS et JavaScript.",
         "link": "https://github.com/sylvain74pro-tech/P07-Sophie-Bluel#"
     },
     {
         "image": "print-it.webp",
         "title": "print-it",
-        "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-        "link": "https://github.com/sylvain74pro-tech/p06-javascript-print-it#"
+        "text": "J’ai développé un carrousel dynamique en JavaScript pour le site d’une imprimerie, avec des flèches de navigation et des indicateurs de défilement.",
+        "link": "https://github.com/sylvain74pro-tech/p06-javascript-print-it"
     },
     {
         "image": "aurora-travel.webp",
         "title": "Aurora Travel",
-        "text": "Site de voyage développé en HTML, CSS et JavaScript. Le lien ouvre le visuel du projet en grand.",
-        "link": "images/Mes%20projets/aurora-travel.webp"
+        "text": "J’ai conçu un site d’agence de voyages en HTML, CSS et JavaScript pour présenter différentes destinations.",
+        "link": "https://github.com/sylvain74pro-tech/aurora-travel-html-css-js"
     },
     {
         "image": "DriveLux.webp",
         "title": "DriveLux",
-        "text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+        "text": "J’ai conçu un site e-commerce pour une entreprise de location de véhicules, en utilisant HTML, CSS et JavaScript.",
         "link": "https://github.com/sylvain74pro-tech/DriveLux-site#"
     }
 ]
