@@ -2,7 +2,7 @@
     {
         "image": "booki.webp",
         "title": "Booki",
-        "text": "J’ai intégré une page de réservation d’hébergements à partir de maquettes et adapté son affichage aux différents écrans..",
+        "text": "J’ai intégré une page de réservation d’hébergements à partir de maquettes et adapté son affichage aux différents écrans.",
         "link": "https://github.com/sylvain74pro-tech/p03-booki#"
     },
     {
@@ -13,13 +13,13 @@
     },
     {
         "image": "sophie-bluel.webp",
-        "title": "sophie bluel",
+        "title": "Sophie Bluel",
         "text": "J’ai conçu un site de portfolio pour une architecte d’intérieur, en utilisant HTML, CSS et JavaScript.",
         "link": "https://github.com/sylvain74pro-tech/P07-Sophie-Bluel#"
     },
     {
         "image": "print-it.webp",
-        "title": "print-it",
+        "title": "Print-it",
         "text": "J’ai développé un carrousel dynamique en JavaScript pour le site d’une imprimerie, avec des flèches de navigation et des indicateurs de défilement.",
         "link": "https://github.com/sylvain74pro-tech/p06-javascript-print-it"
     },
