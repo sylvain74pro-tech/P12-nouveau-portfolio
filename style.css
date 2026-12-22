@@ -19,14 +19,22 @@
 
 /* display background dark color on navbar scroll */
 .navbarScroll.navbarDark {
-    background-color: #5b5b5b;
+    background-color: #212529;
+}
+
+/* Amélioration du contraste du menu */
+.navbarScroll.navbar-dark .navbar-nav .nav-link {
+    color: #ffffff;
 }
 
 /* hero background image */
 .bgimage {
     height: 100vh;
     max-height: 900px;
-    background: url("images/bureau.webp");
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.6),
+        rgba(0, 0, 0, 0.6)
+    ), url("images/bureau.webp");
     background-size: cover;
     position: relative;
 }
@@ -104,3 +112,34 @@
 }
 
 /* footer */
+
+/* Adaptation de la page d'accueil sur mobile */
+@media screen and (max-width: 768px) {
+
+    .hero_title {
+        font-size: 2rem;
+        overflow-wrap: anywhere;
+    }
+
+    .hero_desc {
+        font-size: 1.2rem;
+    }
+
+    .hero-text {
+        width: 100%;
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .navbarScroll {
+        background-color: #343a40;
+    }
+
+    .bgimage {
+        background-position: center;
+        background-image: linear-gradient(
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.5)
+        ), url("images/bureau.webp");
+    }
+}
