@@ -84,6 +84,13 @@
 }
 
 /* portfolio */
+#portfolio .card-img-top {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background-color: #f5f6f8;
+}
+
 #portfolio p {
     text-align: center;
 }
