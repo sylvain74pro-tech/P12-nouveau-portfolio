@@ -17,7 +17,7 @@
     padding-bottom: 4rem;
 }
 
-/* display background dark color on navbar scroll */
+.navbarScroll,
 .navbarScroll.navbarDark {
     background-color: #212529;
 }
@@ -43,6 +43,10 @@
     font-size: 4.5rem;
 }
 .hero_desc {
+    display: block;
+    margin-top: 0.5rem;
+    font-weight: 400;
+    line-height: 1.5;
     font-size: 2rem;
 }
 .hero-text {
