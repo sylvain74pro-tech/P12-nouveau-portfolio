@@ -24,15 +24,15 @@
         "link": "https://github.com/sylvain74pro-tech/p06-javascript-print-it"
     },
     {
-        "image": "aurora-travel.webp",
-        "title": "Aurora Travel",
-        "text": "J’ai conçu un site d’agence de voyages en HTML, CSS et JavaScript pour présenter différentes destinations.",
-        "link": "https://github.com/sylvain74pro-tech/aurora-travel-html-css-js"
+        "image": "riding cities.webp",
+        "title": "Riding Cities",
+        "text": "Cours de skate à travers les villes, j’ai conçu un site web pour une entreprise de location de skateboards, en utilisant HTML, CSS et JavaScript.",
+        "link": "https://github.com/sylvain74pro-tech/p02-riding-cities#"
     },
     {
-        "image": "DriveLux.webp",
-        "title": "DriveLux",
+        "image": "payforge.webp",
+        "title": "PayForge",
         "text": "J’ai conçu un site e-commerce pour une entreprise de location de véhicules, en utilisant HTML, CSS et JavaScript.",
-        "link": "https://github.com/sylvain74pro-tech/DriveLux-site#"
+        "link": "https://github.com/sylvain74pro-tech/p11-strategie-de-test#"
     }
 ]
