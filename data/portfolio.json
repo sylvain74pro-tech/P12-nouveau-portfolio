@@ -26,13 +26,13 @@
     {
         "image": "riding cities.webp",
         "title": "Riding Cities",
-        "text": "regroupe des passionnés de glisse et plus particulièrement de skateboard qui œuvrent pour la promotion de ce sport au niveau régional",
+        "text": "J’ai amélioré le site web d’une association de skateboard en HTML et CSS, en intégrant la présentation des membres fondateurs et les plannings des cours pour adultes et enfants.",
         "link": "https://github.com/sylvain74pro-tech/p02-riding-cities#"
     },
     {
         "image": "payforge.webp",
         "title": "PayForge",
-        "text": "J’ai conçu un site e-commerce pour une entreprise de location de véhicules, en utilisant HTML, CSS et JavaScript.",
+        "text": "J’ai élaboré une stratégie de test pour l’application de gestion financière Tomsen, comprenant une revue des exigences, un cahier de recette et une estimation de la charge de travail.",
         "link": "https://github.com/sylvain74pro-tech/p11-strategie-de-test#"
     }
 ]
